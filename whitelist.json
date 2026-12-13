@@ -389,5 +389,14 @@
     "roblox_ids": [],
     "expires": 1800183558468,
     "warned": false
+  },
+  "1005650624882409513": {
+    "discord_id": "1005650624882409513",
+    "sub_tier": "Regular (2 slots)",
+    "base_slots": 2,
+    "bonus_slots": 0,
+    "roblox_ids": [],
+    "expires": 1799944328219,
+    "warned": false
   }
 }
