@@ -382,5 +382,14 @@
     ],
     "expires": 1799944328219,
     "warned": false
+  },
+  "1310011772559822872": {
+    "discord_id": "1310011772559822872",
+    "sub_tier": "Platinum Elite (10 slots)",
+    "base_slots": 10,
+    "bonus_slots": 0,
+    "roblox_ids": [],
+    "expires": 1800478258089,
+    "warned": false
   }
 }
