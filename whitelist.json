@@ -232,18 +232,7 @@
     "sub_tier": "Platinum Elite",
     "base_slots": 10,
     "bonus_slots": 0,
-    "roblox_ids": [
-      "11933439718",
-      "11933482250",
-      "11933516725",
-      "11933579959",
-      "11933604411",
-      "11933649181",
-      "11933661813",
-      "11933684792",
-      "11933703812",
-      "11933740453"
-    ],
+    "roblox_ids": [],
     "expires": 1799152454004,
     "warned": false
   },
@@ -360,7 +349,10 @@
       "11420178266"
     ],
     "expires": 1800183542442,
-    "warned": false
+    "warned": false,
+    "paused": true,
+    "remainingMs": 2170627666,
+    "pausedAt": 1798012914776
   },
   "805033142720397323": {
     "discord_id": "805033142720397323",
@@ -369,7 +361,10 @@
     "bonus_slots": 0,
     "roblox_ids": [],
     "expires": 1800183558468,
-    "warned": false
+    "warned": false,
+    "paused": true,
+    "remainingMs": 2170651056,
+    "pausedAt": 1798012907412
   },
   "1005650624882409513": {
     "discord_id": "1005650624882409513",
