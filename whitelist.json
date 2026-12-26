@@ -390,7 +390,9 @@
     "sub_tier": "Platinum Elite (15 slots)",
     "base_slots": 15,
     "bonus_slots": 0,
-    "roblox_ids": [],
+    "roblox_ids": [
+      "10843099665"
+    ],
     "expires": 1802141110029,
     "warned": false
   }
