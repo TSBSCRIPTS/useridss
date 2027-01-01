@@ -358,10 +358,7 @@
     "sub_tier": "Regular (2 slots)",
     "base_slots": 2,
     "bonus_slots": 0,
-    "roblox_ids": [
-      "5597133246",
-      "6078926454"
-    ],
+    "roblox_ids": [],
     "expires": 1799944328219,
     "warned": false
   },
